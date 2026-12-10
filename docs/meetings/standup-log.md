@@ -22,3 +22,10 @@ The Scrum Master logs the team's short check-ins here (at least three per week d
 - As Product Owner, Ahmed accepted Sprint 2 items CMR-24, CMR-25, CMR-26, CMR-28, CMR-29 and CMR-30 from GitHub evidence; CMR-27 not accepted — still blocked on Dr Cherry Aly's and the TA's emails/usernames.
 - Sprint 4 (Jira, verified 10 Dec 2026 07:05 EET, not started yet): CMR-31 and CMR-32 reopened as To Do for new user tests using self-registration; CMR-27 and CMR-34 In Progress; CMR-36 and CMR-37 To Do. CMR-33 stays Done — user #3 feedback is already in main (PR #16) — so it was not reopened.
 - Shipped 10 Dec 2026: self-registration (PR #18, merged 06:52 EET, main CI green) — live at https://mahmoud1425.pythonanywhere.com/register; new accounts are created as Reporter with a username only, no password.
+
+## 2026-12-10 — User validation results
+- Five real-user sessions are now recorded in feedback.md: Ahmed Mohamed (5/5), Mohamed Omar (5/5), Ahmed Samih (5/5, registered via /register), a university student (5/5), and Mazen (4/5 — found the ticket step confusing).
+- CMR-31, CMR-32 and CMR-33 are Done in Jira with the merged PRs as evidence (PR #21, PR #17, PR #23, PR #29).
+- Improvements shipped from the feedback round: self-registration (PR #18), the invisible registration-link fix (PR #24, PR #27), and a guidance line on the New Ticket page answering Mazen's feedback (CMR-34).
+- Sprint 5 was created for closeout (24 Dec – 7 Jan): final fixes, retrospective, Week 12 demo, and submission (CMR-36, CMR-37, CMR-39, CMR-40).
+- Still blocked: CMR-27 — Dr. Cherry Aly's and the TA's emails/usernames.
