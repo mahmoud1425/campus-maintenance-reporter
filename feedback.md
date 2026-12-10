@@ -22,13 +22,14 @@ Each tester: (1) log in as a Reporter and report a problem with a photo, (2) fol
 - Bugs or issues found:
 
 ## User 3 — Tester: Mahmoud Ashour's user
-- Name:
-- Date:
-- Tasks completed (yes/no):
-- Rating (1–5):
-- What was easy:
-- What was confusing:
-- Bugs or issues found:
+- Name: Mazen
+- Date: 10/12/2026
+- Tasks completed (yes/no): yes — registered a Reporter account, logged in, created a ticket, no photo attached
+- Rating (1–5): 4
+- What was easy: Login
+- What was confusing: The ticket
+- Bugs or issues found: None reported
+- Comment: "كل حاجة كويسة بس مش مية في المية"
 
 ## Changes made based on feedback
 - (to be filled after the tests)
